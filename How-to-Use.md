@@ -2,6 +2,6 @@ Very simple mod, all it does is display the approximate maximum speed and jump h
 
 For reference:
 * The average horse has a speed of 9.675 m/s (minimum 4.8 m/s, maximum 14.5 m/s). Donkeys and mules are always 7.525 m/s.
-* The average horse's jump height is about 3.1 m (minimum ~1.15 m, maximum ~5.9 m). Donkeys and mules are always ~1.7 m.
+* The average horse's jump height is about 2.9 m (minimum ~1.15 m, maximum ~5.9 m). Donkeys and mules are always ~1.7 m.
 
 ![](http://puu.sh/lcoMf/3b5e5fdc0e.png)
